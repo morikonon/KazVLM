@@ -1,0 +1,36 @@
+{
+  "images": 5000,
+  "refs": "all",
+  "bertscore_model": "xlm-roberta-large",
+  "resamples": 1000,
+  "diagnostics": {
+    "A_seed0": {
+      "mean_words": 5.9794,
+      "repetition_pct": 0.06,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.130944198142941,
+      "empty_pct": 0.0
+    },
+    "B_seed0": {
+      "mean_words": 5.862,
+      "repetition_pct": 0.08,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.071739425009863,
+      "empty_pct": 0.0
+    },
+    "C_seed0": {
+      "mean_words": 5.9094,
+      "repetition_pct": 0.06,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0497553618849447,
+      "empty_pct": 0.0
+    },
+    "qolda": {
+      "mean_words": 10.802,
+      "repetition_pct": 0.8,
+      "dialogue_style_pct": 0.06,
+      "kazakh_letter_ratio": 1.022418951172813,
+      "empty_pct": 0.0
+    }
+  }
+}

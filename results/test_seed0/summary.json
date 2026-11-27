@@ -1,0 +1,38 @@
+{
+  "images": 5664,
+  "refs": "all",
+  "bertscore_model": "xlm-roberta-large",
+  "resamples": 1000,
+  "diagnostics": {
+    "A_seed0": {
+      "mean_words": 5.926024011299435,
+      "repetition_pct": 0.07062146892655367,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.1184936690524105,
+      "empty_pct": 0.0,
+      "BLEU (evaluate)": 0.026388062989646813,
+      "METEOR (evaluate)": 0.16489250621359963,
+      "BERTScore-F1 (evaluate, lang=kk)": 0.7401660193378726
+    },
+    "B_seed0": {
+      "mean_words": 5.898834745762712,
+      "repetition_pct": 0.12358757062146894,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0655451753906955,
+      "empty_pct": 0.0,
+      "BLEU (evaluate)": 0.037504908093343406,
+      "METEOR (evaluate)": 0.1934671737366974,
+      "BERTScore-F1 (evaluate, lang=kk)": 0.74970865459576
+    },
+    "C_seed0": {
+      "mean_words": 5.93555790960452,
+      "repetition_pct": 0.12358757062146894,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0422972014441982,
+      "empty_pct": 0.0,
+      "BLEU (evaluate)": 0.04045560566423162,
+      "METEOR (evaluate)": 0.19797483353782455,
+      "BERTScore-F1 (evaluate, lang=kk)": 0.7512850299488101
+    }
+  }
+}

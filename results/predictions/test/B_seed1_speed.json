@@ -1,0 +1,10 @@
+{
+  "images": 5664,
+  "seconds": 725.9155745506287,
+  "images_per_s": 7.802560240571015,
+  "generated_tokens_per_s": 213.42151268197478,
+  "batch_size": 16,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "run": "B_seed1",
+  "checkpoint": "best"
+}

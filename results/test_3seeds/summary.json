@@ -1,0 +1,71 @@
+{
+  "images": 5664,
+  "refs": "all",
+  "bertscore_model": "xlm-roberta-large",
+  "resamples": 1000,
+  "diagnostics": {
+    "A_seed0": {
+      "mean_words": 5.926024011299435,
+      "repetition_pct": 0.07062146892655367,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.1184936690524105,
+      "empty_pct": 0.0
+    },
+    "A_seed1": {
+      "mean_words": 5.9466807909604515,
+      "repetition_pct": 0.1059322033898305,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.1091991548661198,
+      "empty_pct": 0.0
+    },
+    "A_seed2": {
+      "mean_words": 6.050494350282486,
+      "repetition_pct": 0.0882768361581921,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.1037728104473585,
+      "empty_pct": 0.0
+    },
+    "B_seed0": {
+      "mean_words": 5.898834745762712,
+      "repetition_pct": 0.12358757062146894,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0655451753906955,
+      "empty_pct": 0.0
+    },
+    "B_seed1": {
+      "mean_words": 5.895656779661017,
+      "repetition_pct": 0.07062146892655367,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0640563887730259,
+      "empty_pct": 0.0
+    },
+    "B_seed2": {
+      "mean_words": 5.981814971751413,
+      "repetition_pct": 0.1059322033898305,
+      "dialogue_style_pct": 0.01765536723163842,
+      "kazakh_letter_ratio": 1.0549803831986775,
+      "empty_pct": 0.0
+    },
+    "C_seed0": {
+      "mean_words": 5.93555790960452,
+      "repetition_pct": 0.12358757062146894,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0422972014441982,
+      "empty_pct": 0.0
+    },
+    "C_seed1": {
+      "mean_words": 5.9203742937853105,
+      "repetition_pct": 0.15889830508474578,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0395364421614166,
+      "empty_pct": 0.0
+    },
+    "C_seed2": {
+      "mean_words": 5.9798728813559325,
+      "repetition_pct": 0.05296610169491525,
+      "dialogue_style_pct": 0.0,
+      "kazakh_letter_ratio": 1.0566430067287207,
+      "empty_pct": 0.0
+    }
+  }
+}

@@ -1,0 +1,1202 @@
+{
+  "0000": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000573969.jpg"
+  },
+  "0001": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000244589.jpg"
+  },
+  "0002": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000053088.jpg"
+  },
+  "0003": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000490259.jpg"
+  },
+  "0004": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000173812.jpg"
+  },
+  "0005": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000308128.jpg"
+  },
+  "0006": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000015566.jpg"
+  },
+  "0007": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000151583.jpg"
+  },
+  "0008": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000520187.jpg"
+  },
+  "0009": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000476455.jpg"
+  },
+  "0010": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000414684.jpg"
+  },
+  "0011": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000094837.jpg"
+  },
+  "0012": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000361850.jpg"
+  },
+  "0013": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000476455.jpg"
+  },
+  "0014": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000414684.jpg"
+  },
+  "0015": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000367856.jpg"
+  },
+  "0016": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000083696.jpg"
+  },
+  "0017": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000167267.jpg"
+  },
+  "0018": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000223414.jpg"
+  },
+  "0019": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000352828.jpg"
+  },
+  "0020": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000107628.jpg"
+  },
+  "0021": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000228857.jpg"
+  },
+  "0022": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000336987.jpg"
+  },
+  "0023": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000340893.jpg"
+  },
+  "0024": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000291528.jpg"
+  },
+  "0025": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000515066.jpg"
+  },
+  "0026": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000020367.jpg"
+  },
+  "0027": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000117059.jpg"
+  },
+  "0028": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000147000.jpg"
+  },
+  "0029": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000117197.jpg"
+  },
+  "0030": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000111224.jpg"
+  },
+  "0031": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000022423.jpg"
+  },
+  "0032": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000053088.jpg"
+  },
+  "0033": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000506283.jpg"
+  },
+  "0034": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000294730.jpg"
+  },
+  "0035": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000560879.jpg"
+  },
+  "0036": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000506283.jpg"
+  },
+  "0037": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000386467.jpg"
+  },
+  "0038": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000136820.jpg"
+  },
+  "0039": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000075427.jpg"
+  },
+  "0040": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000244589.jpg"
+  },
+  "0041": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000552553.jpg"
+  },
+  "0042": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000147000.jpg"
+  },
+  "0043": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000334675.jpg"
+  },
+  "0044": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000105626.jpg"
+  },
+  "0045": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000123511.jpg"
+  },
+  "0046": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000515066.jpg"
+  },
+  "0047": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000224264.jpg"
+  },
+  "0048": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000163435.jpg"
+  },
+  "0049": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000001580.jpg"
+  },
+  "0050": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000022423.jpg"
+  },
+  "0051": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000352828.jpg"
+  },
+  "0052": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000286033.jpg"
+  },
+  "0053": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000109835.jpg"
+  },
+  "0054": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000001580.jpg"
+  },
+  "0055": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000223414.jpg"
+  },
+  "0056": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000552553.jpg"
+  },
+  "0057": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000221400.jpg"
+  },
+  "0058": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000378401.jpg"
+  },
+  "0059": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000339914.jpg"
+  },
+  "0060": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000105626.jpg"
+  },
+  "0061": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000372234.jpg"
+  },
+  "0062": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000123511.jpg"
+  },
+  "0063": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000476455.jpg"
+  },
+  "0064": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000294730.jpg"
+  },
+  "0065": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000095300.jpg"
+  },
+  "0066": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000339914.jpg"
+  },
+  "0067": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000088267.jpg"
+  },
+  "0068": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000244589.jpg"
+  },
+  "0069": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000083696.jpg"
+  },
+  "0070": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000378401.jpg"
+  },
+  "0071": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000552956.jpg"
+  },
+  "0072": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000311759.jpg"
+  },
+  "0073": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000517670.jpg"
+  },
+  "0074": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000386467.jpg"
+  },
+  "0075": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000173245.jpg"
+  },
+  "0076": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000151583.jpg"
+  },
+  "0077": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000548061.jpg"
+  },
+  "0078": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000372234.jpg"
+  },
+  "0079": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000462501.jpg"
+  },
+  "0080": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000136820.jpg"
+  },
+  "0081": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000246955.jpg"
+  },
+  "0082": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000351193.jpg"
+  },
+  "0083": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000336718.jpg"
+  },
+  "0084": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000506283.jpg"
+  },
+  "0085": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000446202.jpg"
+  },
+  "0086": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000059295.jpg"
+  },
+  "0087": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000383173.jpg"
+  },
+  "0088": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000111224.jpg"
+  },
+  "0089": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000308128.jpg"
+  },
+  "0090": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000136938.jpg"
+  },
+  "0091": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000221400.jpg"
+  },
+  "0092": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000119495.jpg"
+  },
+  "0093": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000259591.jpg"
+  },
+  "0094": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000015566.jpg"
+  },
+  "0095": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000386074.jpg"
+  },
+  "0096": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000262651.jpg"
+  },
+  "0097": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000311759.jpg"
+  },
+  "0098": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000117197.jpg"
+  },
+  "0099": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000305975.jpg"
+  },
+  "0100": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000139883.jpg"
+  },
+  "0101": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000383173.jpg"
+  },
+  "0102": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000361850.jpg"
+  },
+  "0103": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000109835.jpg"
+  },
+  "0104": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000152106.jpg"
+  },
+  "0105": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000336718.jpg"
+  },
+  "0106": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000077020.jpg"
+  },
+  "0107": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000568009.jpg"
+  },
+  "0108": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000414684.jpg"
+  },
+  "0109": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000109835.jpg"
+  },
+  "0110": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000462501.jpg"
+  },
+  "0111": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000445965.jpg"
+  },
+  "0112": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000173245.jpg"
+  },
+  "0113": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000136938.jpg"
+  },
+  "0114": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000446202.jpg"
+  },
+  "0115": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000547196.jpg"
+  },
+  "0116": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000410108.jpg"
+  },
+  "0117": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000377183.jpg"
+  },
+  "0118": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000386074.jpg"
+  },
+  "0119": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000548061.jpg"
+  },
+  "0120": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000117059.jpg"
+  },
+  "0121": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000552956.jpg"
+  },
+  "0122": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000107628.jpg"
+  },
+  "0123": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000020367.jpg"
+  },
+  "0124": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000221400.jpg"
+  },
+  "0125": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000245354.jpg"
+  },
+  "0126": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000424349.jpg"
+  },
+  "0127": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000032364.jpg"
+  },
+  "0128": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000117197.jpg"
+  },
+  "0129": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000378401.jpg"
+  },
+  "0130": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000548061.jpg"
+  },
+  "0131": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000139883.jpg"
+  },
+  "0132": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000304759.jpg"
+  },
+  "0133": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000369016.jpg"
+  },
+  "0134": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000340179.jpg"
+  },
+  "0135": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000147000.jpg"
+  },
+  "0136": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000077020.jpg"
+  },
+  "0137": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000144814.jpg"
+  },
+  "0138": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000564162.jpg"
+  },
+  "0139": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000336718.jpg"
+  },
+  "0140": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000305564.jpg"
+  },
+  "0141": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000127802.jpg"
+  },
+  "0142": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000245354.jpg"
+  },
+  "0143": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000424349.jpg"
+  },
+  "0144": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000340179.jpg"
+  },
+  "0145": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000287900.jpg"
+  },
+  "0146": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000107162.jpg"
+  },
+  "0147": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000339914.jpg"
+  },
+  "0148": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000515066.jpg"
+  },
+  "0149": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000095300.jpg"
+  },
+  "0150": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000194634.jpg"
+  },
+  "0151": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000127802.jpg"
+  },
+  "0152": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000044679.jpg"
+  },
+  "0153": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000552553.jpg"
+  },
+  "0154": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000351193.jpg"
+  },
+  "0155": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000446202.jpg"
+  },
+  "0156": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000281578.jpg"
+  },
+  "0157": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000245354.jpg"
+  },
+  "0158": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000445965.jpg"
+  },
+  "0159": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000107628.jpg"
+  },
+  "0160": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000259591.jpg"
+  },
+  "0161": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000262651.jpg"
+  },
+  "0162": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000077020.jpg"
+  },
+  "0163": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000573969.jpg"
+  },
+  "0164": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000520187.jpg"
+  },
+  "0165": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000088267.jpg"
+  },
+  "0166": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000287900.jpg"
+  },
+  "0167": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000410108.jpg"
+  },
+  "0168": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000075427.jpg"
+  },
+  "0169": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000286033.jpg"
+  },
+  "0170": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000259591.jpg"
+  },
+  "0171": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000117059.jpg"
+  },
+  "0172": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000336987.jpg"
+  },
+  "0173": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000304759.jpg"
+  },
+  "0174": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000173245.jpg"
+  },
+  "0175": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000470073.jpg"
+  },
+  "0176": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000059295.jpg"
+  },
+  "0177": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000372234.jpg"
+  },
+  "0178": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000281578.jpg"
+  },
+  "0179": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000377183.jpg"
+  },
+  "0180": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000162898.jpg"
+  },
+  "0181": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000568009.jpg"
+  },
+  "0182": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000194634.jpg"
+  },
+  "0183": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000334675.jpg"
+  },
+  "0184": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000083696.jpg"
+  },
+  "0185": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000305564.jpg"
+  },
+  "0186": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000383173.jpg"
+  },
+  "0187": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000020367.jpg"
+  },
+  "0188": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000340893.jpg"
+  },
+  "0189": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000424349.jpg"
+  },
+  "0190": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000281578.jpg"
+  },
+  "0191": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000340893.jpg"
+  },
+  "0192": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000490259.jpg"
+  },
+  "0193": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000330988.jpg"
+  },
+  "0194": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000224264.jpg"
+  },
+  "0195": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000553531.jpg"
+  },
+  "0196": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000386074.jpg"
+  },
+  "0197": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000246955.jpg"
+  },
+  "0198": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000173812.jpg"
+  },
+  "0199": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000462501.jpg"
+  },
+  "0200": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000224264.jpg"
+  },
+  "0201": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000151583.jpg"
+  },
+  "0202": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000162898.jpg"
+  },
+  "0203": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000517670.jpg"
+  },
+  "0204": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000127802.jpg"
+  },
+  "0205": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000032364.jpg"
+  },
+  "0206": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000022423.jpg"
+  },
+  "0207": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000356507.jpg"
+  },
+  "0208": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000264151.jpg"
+  },
+  "0209": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000167267.jpg"
+  },
+  "0210": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000330988.jpg"
+  },
+  "0211": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000001580.jpg"
+  },
+  "0212": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000105626.jpg"
+  },
+  "0213": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000107162.jpg"
+  },
+  "0214": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000410108.jpg"
+  },
+  "0215": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000136820.jpg"
+  },
+  "0216": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000547196.jpg"
+  },
+  "0217": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000334675.jpg"
+  },
+  "0218": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000167267.jpg"
+  },
+  "0219": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000262651.jpg"
+  },
+  "0220": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000573969.jpg"
+  },
+  "0221": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000304759.jpg"
+  },
+  "0222": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000059295.jpg"
+  },
+  "0223": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000139883.jpg"
+  },
+  "0224": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000517670.jpg"
+  },
+  "0225": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000286033.jpg"
+  },
+  "0226": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000553531.jpg"
+  },
+  "0227": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000119495.jpg"
+  },
+  "0228": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000560879.jpg"
+  },
+  "0229": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000228857.jpg"
+  },
+  "0230": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000223414.jpg"
+  },
+  "0231": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000294730.jpg"
+  },
+  "0232": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000564162.jpg"
+  },
+  "0233": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000361850.jpg"
+  },
+  "0234": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000144814.jpg"
+  },
+  "0235": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000552956.jpg"
+  },
+  "0236": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000287900.jpg"
+  },
+  "0237": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000152106.jpg"
+  },
+  "0238": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000512836.jpg"
+  },
+  "0239": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000369016.jpg"
+  },
+  "0240": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000264151.jpg"
+  },
+  "0241": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000336987.jpg"
+  },
+  "0242": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000564162.jpg"
+  },
+  "0243": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000351193.jpg"
+  },
+  "0244": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000107162.jpg"
+  },
+  "0245": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000356507.jpg"
+  },
+  "0246": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000305975.jpg"
+  },
+  "0247": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000226451.jpg"
+  },
+  "0248": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000520187.jpg"
+  },
+  "0249": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000163435.jpg"
+  },
+  "0250": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000291528.jpg"
+  },
+  "0251": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000291528.jpg"
+  },
+  "0252": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000111224.jpg"
+  },
+  "0253": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000490259.jpg"
+  },
+  "0254": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000386467.jpg"
+  },
+  "0255": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000470073.jpg"
+  },
+  "0256": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000044679.jpg"
+  },
+  "0257": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000094837.jpg"
+  },
+  "0258": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000163435.jpg"
+  },
+  "0259": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000547196.jpg"
+  },
+  "0260": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000308128.jpg"
+  },
+  "0261": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000367856.jpg"
+  },
+  "0262": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000173812.jpg"
+  },
+  "0263": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000032364.jpg"
+  },
+  "0264": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000015566.jpg"
+  },
+  "0265": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000352828.jpg"
+  },
+  "0266": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000044679.jpg"
+  },
+  "0267": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000088267.jpg"
+  },
+  "0268": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000356507.jpg"
+  },
+  "0269": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000246955.jpg"
+  },
+  "0270": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000136938.jpg"
+  },
+  "0271": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000194634.jpg"
+  },
+  "0272": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000119495.jpg"
+  },
+  "0273": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000094837.jpg"
+  },
+  "0274": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000553531.jpg"
+  },
+  "0275": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000305564.jpg"
+  },
+  "0276": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000512836.jpg"
+  },
+  "0277": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000053088.jpg"
+  },
+  "0278": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000075427.jpg"
+  },
+  "0279": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000367856.jpg"
+  },
+  "0280": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000264151.jpg"
+  },
+  "0281": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000445965.jpg"
+  },
+  "0282": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000095300.jpg"
+  },
+  "0283": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000228857.jpg"
+  },
+  "0284": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000330988.jpg"
+  },
+  "0285": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000123511.jpg"
+  },
+  "0286": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000369016.jpg"
+  },
+  "0287": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000311759.jpg"
+  },
+  "0288": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000512836.jpg"
+  },
+  "0289": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000144814.jpg"
+  },
+  "0290": {
+    "model": "C",
+    "image_path": "val2014/COCO_val2014_000000152106.jpg"
+  },
+  "0291": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000305975.jpg"
+  },
+  "0292": {
+    "model": "A",
+    "image_path": "train2014/COCO_train2014_000000226451.jpg"
+  },
+  "0293": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000377183.jpg"
+  },
+  "0294": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000226451.jpg"
+  },
+  "0295": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000568009.jpg"
+  },
+  "0296": {
+    "model": "A",
+    "image_path": "val2014/COCO_val2014_000000340179.jpg"
+  },
+  "0297": {
+    "model": "C",
+    "image_path": "train2014/COCO_train2014_000000162898.jpg"
+  },
+  "0298": {
+    "model": "B",
+    "image_path": "train2014/COCO_train2014_000000470073.jpg"
+  },
+  "0299": {
+    "model": "B",
+    "image_path": "val2014/COCO_val2014_000000560879.jpg"
+  }
+}
