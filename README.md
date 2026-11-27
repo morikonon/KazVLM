@@ -85,8 +85,10 @@ Training and evaluation need a GPU with ≥ 16 GB memory; all reported runs used
 
 ## Data
 
-The training corpus (`coco_kazakh_train_FULL.json`) is COCO-2014 (Karpathy train + restval + val captions)
-translated into Kazakh with NLLB-200; `scripts/translate_nllb.py` regenerates it. Images: COCO 2014
+The training corpus (`coco_kazakh_train_FULL.json`) holds the five COCO-2014 captions of every image in the
+Karpathy training split (train + restval, 113,287 images), translated into Kazakh with NLLB-200
+(nllb-200-3.3B); 23 images without a Kazakh caption were dropped, leaving 113,264. Karpathy validation and
+test images are not in the corpus. `scripts/translate_nllb.py` regenerates it. Images: COCO 2014
 `train2014/` and `val2014/` under one root folder. `data/split.json` lists the 101,937 / 5,663 / 5,664
 train / validation / test images (split by image, seed 42).
 
