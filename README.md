@@ -107,10 +107,12 @@ mean ± std; `--legacy` reproduces the first-version (single-reference) scores.
 
 ## Pretrained weights
 
-The connector (and LoRA adapter for C) of all nine runs: `weights/` (to be uploaded to the Hugging Face Hub).
-Each folder is a run folder for `generate.py`:
+The connector (and LoRA adapter for C) of all nine runs, 1.8 GB, are attached to the
+[`weights-v1` release](https://github.com/morikonon/KazVLM/releases/tag/weights-v1).
+The script downloads them into `weights/<run>/` and checks their SHA-256:
 
 ```bash
+python scripts/download_weights.py --runs C_seed0
 python scripts/generate.py --run weights/C_seed0 --image-dir my_photos --out captions.jsonl
 ```
 
