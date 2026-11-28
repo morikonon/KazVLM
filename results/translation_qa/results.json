@@ -1,0 +1,23 @@
+{
+  "adequacy_1to5": {
+    "mean": 3.9683333333333337,
+    "ci_low": 3.836625,
+    "ci_high": 4.085,
+    "krippendorff_alpha": 0.3474621252030161,
+    "items": 200
+  },
+  "fluency_1to5": {
+    "mean": 3.838333333333333,
+    "ci_low": 3.7216666666666662,
+    "ci_high": 3.95,
+    "krippendorff_alpha": 0.2691668507466076,
+    "items": 200
+  },
+  "critical_error_0or1": {
+    "mean": 26.0,
+    "ci_low": 21.833333333333332,
+    "ci_high": 30.00416666666666,
+    "krippendorff_alpha": 0.22167359667359665,
+    "items": 200
+  }
+}
